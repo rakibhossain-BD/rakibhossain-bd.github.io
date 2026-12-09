@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV - Rakib Hossain</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --accent:#1d3d30; --gold:#d4a24c; --green:#3d7a58; --ink:#1b2b24; --muted:#5f6f68; --line:#dfe6e2; --soft:#e6eee9; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
+  body { font-family:"Segoe UI", Arial, Helvetica, sans-serif; color:var(--ink); font-size:9.6pt; line-height:1.38; background:#e9edef; }
+
+  .page { width:210mm; height:297mm; padding:13mm 16mm; margin:10px auto; background:#fff; position:relative; overflow:hidden; box-shadow:0 2px 10px rgba(0,0,0,.15); }
+
+  .header { display:flex; align-items:center; gap:18px; background:var(--accent); color:#fff; margin:-13mm -16mm 10px; padding:7mm 16mm 5mm; border-bottom:4px solid var(--gold); }
+  .photo { width:32mm; height:32mm; border:2px solid #4d7a69; border-radius:4px; background:#2f5a49; display:flex; align-items:center; justify-content:center; color:#fff; font-size:20pt; font-weight:700; flex:none; overflow:hidden; position:relative; }
+  .photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .header h1 { margin:0; font-size:25pt; letter-spacing:.5px; line-height:1.15; text-transform:uppercase; }
+  .header .title { font-size:11pt; color:var(--gold); font-weight:600; margin:3px 0 9px; }
+  .contact { display:grid; grid-template-columns:auto auto; gap:2px 22px; font-size:9.6pt; }
+  .contact b { color:var(--gold); display:inline-block; min-width:62px; }
+  .contact a { color:inherit; text-decoration:none; }
+
+  h2 { font-size:11pt; color:var(--accent); margin:9px 0 5px; text-transform:uppercase; letter-spacing:1px; padding-bottom:3px; border-bottom:2px solid var(--gold); }
+  p { margin:0 0 5px; text-align:justify; }
+  ul { margin:3px 0 0; padding-left:18px; }
+  li { margin-bottom:1px; }
+
+  .job { margin-bottom:7px; }
+  .job h3 { margin:0; font-size:10.5pt; display:flex; justify-content:space-between; gap:10px; }
+  .job h3 span { font-weight:600; color:var(--accent); font-size:9pt; background:var(--soft); padding:1px 10px; border-radius:999px; white-space:nowrap; align-self:flex-start; }
+  .job .org { color:var(--green); font-weight:600; font-size:9.2pt; margin-bottom:1px; }
+
+  .skills { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .skills div { border:1px solid var(--line); border-radius:8px; padding:7px 10px; }
+  .skills h4 { margin:0 0 4px; font-size:10pt; color:var(--accent); }
+  .skills ul { padding-left:15px; font-size:9.4pt; }
+
+  .edu { border-left:3px solid var(--gold); padding:1px 0 1px 12px; margin-bottom:9px; }
+  .edu h3 { margin:0; font-size:11pt; }
+  .edu .sub { color:var(--green); font-weight:600; font-size:9.6pt; }
+
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:6px 24px; }
+  table.info { width:100%; border-collapse:collapse; }
+  table.info td { padding:3px 6px; border-bottom:1px dotted var(--line); vertical-align:top; }
+  table.info td:first-child { width:30%; font-weight:600; color:var(--accent); }
+
+ .sign { position:absolute; right:16mm; bottom:14mm; text-align:right; }
+  .sign img { display:block; margin-left:auto; height:16mm; max-width:60mm; object-fit:contain; }
+  .sign .line { display:inline-block; border-top:1px solid var(--ink); padding-top:4px; min-width:55mm; text-align:center; font-size:9.6pt; }
+  .sign .line b { display:block; font-size:10.5pt; }
+
+  .print-btn { position:fixed; right:18px; bottom:18px; z-index:10; background:var(--gold); color:#1b2b24; border:0; border-radius:999px; padding:11px 20px; font:700 10.5pt "Segoe UI", Arial, sans-serif; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,.25); }
+
+  @media screen and (max-width:900px) {
+    .page { width:calc(100% - 20px); height:auto; padding:12mm 10mm; }
+    .sign { position:static; margin-top:34px; }
+    .header { margin:-12mm -10mm 12px; padding:8mm 10mm 6mm; }
+  }
+  @media screen and (max-width:640px) {
+    body { background:#fff; }
+    .page { width:100%; margin:0; padding:0 16px 16px; box-shadow:none; border-bottom:8px solid #e9edef; }
+    .header { flex-direction:column; text-align:center; margin:0 -16px 12px; padding:20px 16px 16px; gap:12px; }
+    .header h1 { font-size:20pt; }
+    .contact { grid-template-columns:1fr; text-align:left; }
+    p { text-align:left; }
+    .job h3 { flex-direction:column; gap:3px; }
+    .skills, .two { grid-template-columns:1fr; }
+    .print-btn { right:10px; bottom:10px; padding:9px 14px; font-size:9pt; }
+  }
+  @media print {
+    body { background:#fff; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .print-btn { display:none !important; }
+    .page { width:210mm; height:297mm; padding:13mm 16mm; margin:0; box-shadow:none; border:0; overflow:hidden; page-break-after:always; break-after:page; }
+    .page:last-child { page-break-after:auto; break-after:auto; }
+    .header { margin:-13mm -16mm 10px; padding:7mm 16mm 5mm; flex-direction:row; text-align:left; }
+    .contact { grid-template-columns:auto auto; }
+    .skills { grid-template-columns:repeat(3,1fr); }
+    .two { grid-template-columns:1fr 1fr; }
+    .sign { position:absolute; right:16mm; bottom:14mm; margin:0; }
+  }
+</style>
+</head>
+<body>
+
+<button class="print-btn" onclick="window.print()" aria-label="Print or save as PDF">🖨 Print / Save PDF</button>
+
+<!-- ============ PAGE 1 ============ -->
+<section class="page">
+  <div class="header">
+    <div class="photo">RH<img src="photo.jpg" alt="Rakib Hossain" onerror="this.remove()"></div>
+    <div>
+      <h1>Rakib Hossain</h1>
+      <div class="title">Data Analyst · MIS &amp; Business Reporting · Web Tools Builder</div>
+      <div class="contact">
+        <div><b>Mobile</b> <a href="tel:+8801516545468">01516-545468</a></div>
+        <div><b>Email</b> <a href="mailto:mdrakib19999@gmail.com">mdrakib19999@gmail.com</a></div>
+        <div><b>Location</b> Jashore, Bangladesh</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 style="margin-top:0">Professional Summary</h2>
+  <p>Data-driven professional currently working as <b>Data Analyst (Executive – Administration)</b> at Modina Auto Parts Ltd., Jashore. I prepare daily, weekly and monthly MIS reports, analyze sales performance against targets, and build interactive Excel dashboards that support management decisions. My path combines computer training, accounts, VAT compliance and data analysis, giving me a solid understanding of how business numbers are recorded, verified and turned into insight. I also build digital solutions with HTML, CSS, JavaScript, Google Apps Script, Supabase and GitHub Hosting, and actively use AI tools to improve productivity and automation.</p>
+
+  <h2>Professional Experience</h2>
+
+  <div class="job">
+    <h3>Data Analyst | Executive – Administration <span>Nov 2023 – Present</span></h3>
+    <div class="org">Modina Auto Parts Ltd., Jashore</div>
+    <ul>
+      <li>Prepare daily, weekly and monthly MIS reports for management.</li>
+      <li>Analyze sales performance, target vs. achievement and business growth.</li>
+      <li>Develop interactive Excel dashboards using Pivot Tables, Pivot Charts and Slicers.</li>
+      <li>Conduct district-wise and division-wise sales analysis, and customer-wise performance and trend analysis.</li>
+      <li>Maintain local and LC import purchase data and prepare comparative reports.</li>
+      <li>Monitor inventory records and verify imported goods against packing lists.</li>
+      <li>Support management decision-making through data analysis and reporting; coordinate administrative operations and business documentation.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Assistant VAT Officer <span>Feb 2022 – Nov 2023</span></h3>
+    <div class="org">Modina Auto Parts Ltd., Jashore</div>
+    <ul>
+      <li>Prepared and maintained Mushak 4.3 (Price Declaration) documentation and assisted in submitting VAT price declarations.</li>
+      <li>Verified product-wise price declaration information and supporting documents; maintained records of declared prices for VAT compliance.</li>
+      <li>Prepared Mushak 6.3 (VAT Challan) documentation and verified challans, treasury deposits and payment records against applicable tax periods.</li>
+      <li>Maintained VAT Register Books and identified discrepancies in VAT records, escalating them for correction.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Accounts cum Computer Operator <span>Jul 2021 – Dec 2021</span></h3>
+    <div class="org">Riyadh Enterprise, Al-Rajhi Trading, Rupdia</div>
+    <ul>
+      <li>Maintained daily cash, bank, sales, purchase and expense entries in accounting software and Excel.</li>
+      <li>Reconciled bank statements, cash book balances, customer and supplier accounts, and recorded corrections.</li>
+      <li>Prepared invoices, supplier bills, receipts, payment vouchers and journal vouchers after checking supporting documents.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Computer Instructor <span>May 2018 – Jun 2021</span></h3>
+    <div class="org">Aces Computer Training Institute (33077) | Genius Computer Training Institute (33212), Zirat – Rupdia Bazar</div>
+    <ul>
+      <li>Taught Microsoft Word (formatting, tables, page layouts) and Microsoft Excel (data entry, formulas, sorting, filtering).</li>
+      <li>Explained networking fundamentals: LAN/WAN, topologies, routers, switches and access points.</li>
+      <li>Taught computer hardware identification, installation of components, peripherals and device drivers.</li>
+      <li>Instructed learners on email, web browsers and safe online practices, with individual practical support.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PAGE 2 ============ -->
+<section class="page">
+  <h2 style="margin-top:0">Skills &amp; Expertise</h2>
+  <div class="skills">
+    <div><h4>Data &amp; Reporting</h4><ul>
+      <li>Advanced Microsoft Excel</li><li>Data Analysis &amp; Visualization</li><li>MIS Reporting &amp; Dashboards</li><li>Sales &amp; Business Performance Analysis</li></ul></div>
+    <div><h4>Web &amp; Automation</h4><ul>
+      <li>HTML5, CSS3 &amp; JavaScript</li><li>GitHub Hosting</li><li>Supabase Database</li><li>Google Sheets &amp; Apps Script</li><li>AppSheet &amp; Web App Development</li></ul></div>
+    <div><h4>Professional</h4><ul>
+      <li>IT &amp; Technical Skills</li><li>Administrative &amp; Professional Skills</li><li>Office Applications</li><li>AI Tools &amp; Digital Productivity</li></ul></div>
+  </div>
+
+  <h2>Education</h2>
+  <div class="edu">
+    <h3>Master of Science (M.Sc.) in Geography</h3>
+    <div class="sub">National University, Gazipur</div>
+    <ul>
+      <li>Advanced spatial analysis using GIS and remote sensing.</li>
+      <li>Research methods, fieldwork, data collection and statistical analysis.</li>
+      <li>Environmental management and climate change adaptation.</li>
+      <li>Urban and regional planning: land-use change and spatial development.</li>
+    </ul>
+  </div>
+  <div class="edu">
+    <h3>Bachelor of Science (B.Sc.) in Geography</h3>
+    <div class="sub">National University, Gazipur</div>
+    <ul>
+      <li>Physical geography: geomorphology, climatology, hydrology.</li>
+      <li>Human geography: population, migration, cultural landscapes.</li>
+      <li>GIS fundamentals: spatial data capture, databases and map layers.</li>
+    </ul>
+  </div>
+  <div class="edu">
+    <h3>Higher Secondary Certificate (H.S.C)</h3>
+    <div class="sub">Rupdia Shaheed Smrity College, Jashore</div>
+  </div>
+
+  <h2>Courses &amp; Certifications</h2>
+  <div class="edu">
+    <h3>AI Integrated Selling Skills for High Performance</h3>
+    <div class="sub">Future Icon</div>
+    <ul>
+      <li>AI-enhanced sales prospecting and lead prioritization.</li>
+      <li>Data-driven customer insights for personalized selling.</li>
+      <li>AI-assisted sales forecasting and performance optimization.</li>
+    </ul>
+  </div>
+  <div class="edu">
+    <h3>Advance Excel</h3>
+    <div class="sub">Lean Sigma IT Solutions</div>
+  </div>
+
+  <div class="two">
+    <div>
+      <h2>Languages</h2>
+      <table class="info">
+        <tr><td>Bangla</td><td>Native / C1</td></tr>
+        <tr><td>English</td><td>Moderate</td></tr>
+        <tr><td>Hindi</td><td>Beginner</td></tr>
+      </table>
+    </div>
+    <div>
+      <h2>Interests</h2>
+      <ul>
+        <li>Artificial Intelligence &amp; Machine Learning</li>
+        <li>Data Analysis &amp; Technology Innovation</li>
+        <li>Digital Solutions &amp; Automation</li>
+        <li>Web Development &amp; Programming</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sign">
+    <img src="signature.png" alt="Signature" onerror="this.remove()">
+    <div class="line"><b>Rakib Hossain</b>Date: <span id="today"></span></div>
+  </div>
+</section>
+
+<script>
+  (function(){
+    var d=new Date();
+    var m=["January","February","March","April","May","June","July","August","September","October","November","December"];
+    document.getElementById("today").textContent=("0"+d.getDate()).slice(-2)+" "+m[d.getMonth()]+" "+d.getFullYear();
+  })();
+</script>
+
+</body>
+</html>
