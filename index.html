@@ -35,7 +35,10 @@
   .links{display:flex;gap:22px}
   .links a{color:#cfe3d8;font-size:.92rem;transition:color .2s}
   .links a:hover{color:#fff}
-  @media(max-width:720px){.links{display:none}}
+  .links{align-items:center}
+  .links a.dl{background:var(--accent);color:#1b1305;font-weight:600;padding:7px 16px;border-radius:999px;transition:transform .15s,background .2s}
+  .links a.dl:hover{color:#1b1305;background:#e3b866;transform:translateY(-1px)}
+  @media(max-width:720px){.links a:not(.dl){display:none}.links a.dl{padding:6px 14px;font-size:.85rem}}
 
   /* HERO */
   header.hero{background:linear-gradient(135deg,var(--green-900),var(--green-700));color:#fff;padding:72px 0 84px;position:relative;overflow:hidden}
@@ -159,6 +162,7 @@
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
+      <a class="dl" href="cv.html" title="Download">&#11015; Download</a>
     </div>
   </div>
 </nav>
